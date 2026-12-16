@@ -42,7 +42,7 @@
 ```
 ┌─ stats ────────────────────────────────────────────┐  ┌─ where the commits went ───────────────────────────┐
 │ commits (1y)       2.7k │ merged PRs            30 │  │ SoumyaEXE            ╢██████████████████████   131 │
-│ contributions        3k │ issues                26 │  │ TellTail             ╢█████████████─────────    79 │
+│ contributions      2.9k │ issues                26 │  │ TellTail             ╢█████████████─────────    79 │
 │ stars earned        116 │ forks                 26 │  │ leash                ╢████████████──────────    74 │
 │ repos                19 │ code reviews           3 │  │ Atlas-Forensic-Vault ╢████████──────────────    50 │
 │ followers            81 │ following              8 │  │ 3d-Solar-System-Thre ╢████████──────────────    50 │
