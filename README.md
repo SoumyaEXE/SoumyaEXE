@@ -49,7 +49,7 @@
 │ current streak       4d │ longest streak       23d │  │ GLASSPOCKET          ╢███████───────────────    42 │
 │                                                    │  │                      ╚══════════════════════       │
 ├─ meta ─────────────────────────────────────────────┤  ├─ verdict ──────────────────────────────────────────┤
-│ account age       1844d │ joined          nov 2021 │  │ 19 repos touched · 626 commits by me               │
+│ account age       1845d │ joined          nov 2021 │  │ 19 repos touched · 626 commits by me               │
 └────────────────────────────────────────────────────┘  └────────────────────────────────────────────────────┘
 ```
 <!--END:top-->
