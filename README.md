@@ -46,10 +46,10 @@
 │ stars earned        116 │ forks                 26 │  │ leash                ╢████████████──────────    74 │
 │ repos                20 │ code reviews           3 │  │ Atlas-Forensic-Vault ╢████████──────────────    50 │
 │ followers            81 │ following              8 │  │ 3d-Solar-System-Thre ╢████████──────────────    50 │
-│ current streak       4d │ longest streak       23d │  │ GLASSPOCKET          ╢███████───────────────    42 │
+│ current streak       5d │ longest streak       23d │  │ GLASSPOCKET          ╢███████───────────────    42 │
 │                                                    │  │                      ╚══════════════════════       │
 ├─ meta ─────────────────────────────────────────────┤  ├─ verdict ──────────────────────────────────────────┤
-│ account age       1851d │ joined          nov 2021 │  │ 20 repos touched · 627 commits by me               │
+│ account age       1852d │ joined          nov 2021 │  │ 20 repos touched · 627 commits by me               │
 └────────────────────────────────────────────────────┘  └────────────────────────────────────────────────────┘
 ```
 <!--END:top-->
