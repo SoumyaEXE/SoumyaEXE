@@ -43,10 +43,10 @@
 ┌─ stats ────────────────────────────────────────────┐  ┌─ where the commits went ───────────────────────────┐
 │ commits (1y)       2.7k │ merged PRs            31 │  │ SoumyaEXE            ╢██████████████████████   131 │
 │ contributions        3k │ issues                26 │  │ TellTail             ╢█████████████─────────    79 │
-│ stars earned        116 │ forks                 26 │  │ leash                ╢████████████──────────    74 │
+│ stars earned        117 │ forks                 26 │  │ leash                ╢████████████──────────    74 │
 │ repos                20 │ code reviews           3 │  │ Atlas-Forensic-Vault ╢████████──────────────    50 │
 │ followers            81 │ following              8 │  │ 3d-Solar-System-Thre ╢████████──────────────    50 │
-│ current streak       3d │ longest streak       23d │  │ GLASSPOCKET          ╢███████───────────────    42 │
+│ current streak       4d │ longest streak       23d │  │ GLASSPOCKET          ╢███████───────────────    42 │
 │                                                    │  │                      ╚══════════════════════       │
 ├─ meta ─────────────────────────────────────────────┤  ├─ verdict ──────────────────────────────────────────┤
 │ account age       1858d │ joined          nov 2021 │  │ 20 repos touched · 627 commits by me               │
